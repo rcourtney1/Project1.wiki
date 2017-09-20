@@ -2,7 +2,7 @@
 <html lang="en">
 <head> 
 <meta charset="UTF-8">
-<title>Randall Courtney: Project 1 for ITMD-361 Fall 2017</title>
+Randall Courtney: Project 1 for ITMD-361 Fall 2017
 </head>
 <h1>Objectives</h1>
 <p>To introduce myself to my Professor and my classmates. To provide a backgound of my skills and my work experience</p>
