@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <title>Randall Courtney: Project 1 for ITMD-361 Fall 2017</title>
 </head>
-<h2><a href="/It's-All-About-the-Airborne!!!!">Airborne
+<h2><a href="/It's-All-About-the-Airborne!!!!">Airborne</a>
 a href="/Hobbies-and-Interests>Hobbies and Interest</a></h2>
 <h1>Objectives</h1>
 <p>To introduce myself to my Professor and my classmates. To provide a backgound of my skills and my work experience</p>
