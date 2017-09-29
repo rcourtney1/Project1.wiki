@@ -18,7 +18,7 @@
 <img src="http://mo.combatvet.org/logo.jpg" alt="CMVA">
 </picture>
 <h2>Studying History</h2>
-<p>I have several passions in my life and history rates near the top. I love all history and believe in the old saying, "Those that fail to study histroy are doomed to repeat it." I love studying World War Two and teh United States Constitution the most.</p>
+<p>I have several passions in my life and history rates near the top. I love all history and believe in the old saying, "Those that fail to study history are doomed to repeat it." I love studying World War Two and the United States Constitution the most.</p>
 <picture>
 <img src="https://images-na.ssl-images-amazon.com/images/I/61KZSkBF8NL._SY550_.jpg" alt="WWII">
 </picture>
