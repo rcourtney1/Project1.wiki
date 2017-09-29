@@ -4,8 +4,11 @@
 <meta charset="UTF-8">
 <title>Randall Courtney: Project 1 for ITMD-361 Fall 2017</title>
 </head>
-<h2><a href="/It's-All-About-the-Airborne!!!!">Airborne</a>
-a href="/Hobbies-and-Interests>Hobbies and Interest</a></h2>
+<a href="/It's-All-About-the-Airborne!!!!">
+<h2>Airborne</h2></a>
+<a href="/Hobbies-and-Interests>Hobbies and Interest>
+<h2>Hobbies and Interest</h2></a>
+<body>
 <h1>Objectives</h1>
 <p>To introduce myself to my Professor and my classmates. To provide a backgound of my skills and my work experience</p>
 <h1>Skills and Ablilities</h1>
@@ -39,3 +42,4 @@ a href="/Hobbies-and-Interests>Hobbies and Interest</a></h2>
 <li><strong>United States Army Advanced Leaders Course,</strong> Fort Gordon, Georgia: November 1995; Graduate</li>
 <li><strong>United States Army Warrior Leaders Course,</strong> Camp Jackson, South Korea: February 1995; Graduate</li>
 </ul>
+</body>
